@@ -1,0 +1,22 @@
+*{
+    margin:0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.cabeçario{
+    display: flex;
+    padding: 20px;
+    background-color: rgb(2, 2, 90);
+    height: 50px;
+}
+
+
+.nome1 {
+    display: flex;
+    gap: 25px;
+    padding-left: 30px;
+    color: gray
+}
+
+
