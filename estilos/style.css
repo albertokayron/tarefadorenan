@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#fundo {
+    background-image: url(../imagens/imagem_fundo.webp);
+}
+
+#inicio {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.3em;
+    color: white;
+    overflow: hidden;
+
+}
+
+.cabeçario {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    height: 60px;
+    border-bottom: 1px solid rgb(163, 163, 163);
+}
+
+
+.nome1 {
+    display: flex;
+    gap: 25px;
+    padding-left: 30px;
+    color: white;
+}
